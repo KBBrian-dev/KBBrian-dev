@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hello, I'm Kiogora Brian
 
-<!--
-**KBBrian-dev/KBBrian-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Computer Science Professional & Scientific Enthusiast
+I am a dedicated developer with a Diploma in Computer Science and a passion for building efficient, high-impact digital solutions. My work bridges the gap between technical ICT infrastructure and advanced software development.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Technical Arsenal
+* **Languages:** Python, Java, JavaScript, HTML/CSS
+* **Core Skills:** Data Structures & Algorithms, Network Maintenance, Hardware Troubleshooting
+* **Scientific Interests:** Artificial Intelligence, Simulation Theory, Human Evolution, and Avian Intelligence
+
+---
+
+### 🛠️ Professional Experience
+* **ICT Specialist:** Experienced in enterprise-level hardware troubleshooting and network management (Meru Teaching & Referral Hospital).
+* **Cloud & Support:** Focused on scalable cloud architecture and technical support assessments.
+
+---
+
+### 🧬 Current Research & Projects
+* **The Algorithm Vault:** Mastering data efficiency in Java.
+* **Scientific Dashboards:** Visualizing theoretical data through modern web interfaces.
+* **AI Exploration:** Studying the biological roots of consciousness and how they translate to machine logic.
+
+---
+
+### 📫 Connect with Me
+* 🔭 Currently working on: **Cloud Infrastructure & AI Simulations**
+* 🌱 Learning: **Advanced Neural Networks**
+* 💬 Ask me about: **Python logic or why Parrots are so smart!**
+
+[Check out my live Portfolio]()
