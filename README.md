@@ -30,4 +30,4 @@ I am a dedicated developer with a Diploma in Computer Science and a passion for 
 * 🌱 Learning: **Advanced Neural Networks**
 * 💬 Ask me about: **Python logic or why Parrots are so smart!**
 
-[Check out my live Portfolio]()
+[Check out my live Portfolio](https://kbbrian-dev.github.io/web-portfolio/)
